@@ -161,9 +161,9 @@ document.addEventListener("DOMContentLoaded", function () {
   // INSTRUKSI: Edit array ini untuk mengubah text yang ditampilkan
   // PENJELASAN: Bisa tambah/kurangi sesuai kebutuhan, tidak ada limit
   const textArray = [
-    "Web Developer", // INSTRUKSI: Ganti dengan profesi Anda
-    "UI/UX Designer", // INSTRUKSI: Atau skill yang dikuasai
-    "Frontend Developer", // INSTRUKSI: Bisa tambah sebanyak mungkin
+    "Graphic Designer", // INSTRUKSI: Ganti dengan profesi Anda
+    "Graphic Design", // INSTRUKSI: Atau skill yang dikuasai
+    "Concepting", // INSTRUKSI: Bisa tambah sebanyak mungkin
     "Creative Problem Solver", // INSTRUKSI: Atau personality trait
   ];
 
